@@ -1,0 +1,13 @@
+{
+  "name": "quantumtrader",
+  "version": "1.0.0",
+  "description": "Autonomous crypto trading agent with multi-signal analysis and reinforcement learning",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "status": "node bot.js --status",
+    "kill": "node bot.js --kill"
+  },
+  "keywords": ["trading", "crypto", "autonomous", "agent", "rl", "bitcoin"],
+  "license": "MIT"
+}

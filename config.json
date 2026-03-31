@@ -1,0 +1,46 @@
+{
+  "mode": "paper",
+  "exchange": "binance",
+  "symbols": [
+    "BTC/USDT",
+    "ETH/USDT"
+  ],
+  "strategy": "drl",
+  "timeframe": "1h",
+  "risk": {
+    "maxPositionPct": 25,
+    "dailyLossLimitPct": 20,
+    "maxLeverage": 3,
+    "stopLossPct": 2,
+    "takeProfitPct": 8,
+    "trailingStopPct": 2
+  },
+  "drl": {
+    "lookback": 100,
+    "trainDays": 30,
+    "retrainEveryHours": 24,
+    "actions": [
+      "buy",
+      "sell",
+      "hold"
+    ],
+    "rewardFunction": "pnl"
+  },
+  "scheduling": {
+    "intervalMinutes": 15,
+    "quietHours": {
+      "start": 0,
+      "end": 0
+    },
+    "maxTradesPerDay": 20
+  },
+  "notifications": {
+    "logEveryTrade": true,
+    "alertOnLoss": true,
+    "dailySummary": true
+  },
+  "capital": {
+    "startingBalance": 100,
+    "currency": "USDT"
+  }
+}
